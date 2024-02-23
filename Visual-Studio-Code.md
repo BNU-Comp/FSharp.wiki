@@ -17,7 +17,7 @@
 6. To run the program enter "**dotnet run**"
 7. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
 
-![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet#20run.jpg)
+![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet%20run.jpg)
 
 # Running F# Interactively with VS-Code
 There are several ways that F# can be executed interactively using VS-Code.  
