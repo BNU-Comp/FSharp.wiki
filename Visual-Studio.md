@@ -3,15 +3,14 @@
 
 ## Download Visual Studio 2022
 
-For use at home you can download and install the Community edition of Visual Studio 2022 for free
+For use at home you can download and install the Community edition of Visual Studio 2022 for free on Windows only.
+It is no longer available on the mac.  Users of the mac will now have to use Visual Studio Code or some other IDE.
 
-[Downloading Visual Studio for Windows and Mac](https://visualstudio.microsoft.com/downloads/)   
+[Downloading Visual Studio for Windows](https://visualstudio.microsoft.com/downloads/)   
   
-If you are going to be working on a Mac then you will need to use SQlite, MySQL or follow the video below to install Docker in order to access Microsoft SQL Server in a Linux virtual environment.  This is only need for App03 and App04 both of which create a database
-
 [How to use Microsoft SQL Server in Docker on a Mac](https://www.youtube.com/watch?v=qSbdjQOcd6Q&ab_channel=CompleteCloudGuru)
 
-Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2019 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
+Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2022 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 
 ## New Git Experience in Visual Studio 
 
@@ -33,14 +32,4 @@ Visual Studio Code is a very different product, although the name is similar.  I
 
 You can use Visual Studio Code instead of Visual Studio as it is much smaller and will run much quicker on low performance computers.  It does require the use of the command prompt though.
 [How to use Visual Studio Code for C# Console Applications](https://docs.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code)
-## Class Diagrams in Visual Studio
-You must have selected **Class Designer** in the **Individual Components** tab in Visual Studio Installer.  If you have not, reload Visual Studio Installer and Modify the installation.  
-
-Then watch the following video.
-[How to Add a Class Diagram to Visual Studio](https://www.youtube.com/watch?v=A2cNizik1O0&feature=youtu.be&ab_channel=DerekPeacock)
-
-![Class Designer](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%20Class%20Designer.jpg)
-
-You can then created an empty Diagrams folder inside your project and right click on the folder and Add -> New Item -> Class Diagram
-
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/VS%20Class%20Diagram.jpg)
+ 
