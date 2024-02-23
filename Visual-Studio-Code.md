@@ -6,6 +6,8 @@
 3. You may need to install [Git version control system](https://git-scm.com/download) to use Git inside Visual Stuio Code.
 4. To program in F# you need to install the ionide-F# extension in Visual Studio Code.
 
+![F# Inonide](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-Ionide.jpg)
+
 ## Creating an F# Console Project in the terminal window
 1. Open the Terminal in VS-Code or the OS
 2. Create or goto a folder where all your F# programs will reside. (**cd foldername**)
@@ -14,6 +16,8 @@
 5. Enter "**dotnet new console -lang F#**"
 6. To run the program enter "**dotnet run**"
 7. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
+
+![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet#20run.jpg)
 
 # Running F# Interactively with VS-Code
 There are several ways that F# can be executed interactively using VS-Code.  
