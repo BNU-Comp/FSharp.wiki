@@ -8,12 +8,12 @@
 
 ## Creating an F# Console Project in the terminal window
 1. Open the Terminal in VS-Code or the OS
-2. Create or goto a folder where all your F# programs will reside. (cd foldername)
-3. Create an empty folder for you new program (mkdir foldername)
+2. Create or goto a folder where all your F# programs will reside. (**cd foldername**)
+3. Create an empty folder for you new program (**mkdir foldername**)
 4. Change into the folder (cd foldername).  The terminal prompt should look like "**C:\repos\helloworld**"
 5. Enter "**dotnet new console -lang F#**"
 6. To run the program enter "**dotnet run**"
-7. Before using Git version control add this .gitignore file to you project folder.
+7. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
 
 ## Useful Videos
 1. [Setting Up Visual Studio Code 2022](https://www.youtube.com/watch?v=fJEbVCrEMSE&t=397s&ab_channel=codeSTACKr)    
