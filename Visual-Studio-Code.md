@@ -21,7 +21,7 @@
 
 # Using Git & GitHub Source Control
 1. If Git is not already installed on your computer than install it [Git Downloads](https://git-scm.com/downloads)
-2. Before using Git version control add this [a text file called "**.gitignore**" to your project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
+2. Before using Git version control add this [new text file called "**.gitignore**" to your project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
 3. .gitignore lists all the types of files that do not need to be under sources control.
 4. Goto Source Control in VS Code and Initialise a Git repository.  Commit the changes locally.
 5. Publish your local repository to an empty GitHub repository.  It needs to be public for tutors to access.
