@@ -13,9 +13,10 @@
 2. Create or goto a folder where all your F# programs will reside. (**cd foldername**)
 3. Create an empty folder for you new program (**mkdir foldername**)
 4. Change into the folder (cd foldername).  The terminal prompt should look like "**C:\repos\helloworld**"
-5. Enter "**dotnet new console -lang F#**"
-6. To run the program enter "**dotnet run**"
-7. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
+5. Goto File -> Open Folder and open the folder.
+6. Enter "**dotnet new console -lang F#**"
+7. To run the program enter "**dotnet run**"
+8. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
 
 ![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet%20run.jpg)
 
