@@ -11,7 +11,7 @@ It is no longer available on the mac.  Users of the mac will now have to use Vis
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2022 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 
 # VS F# Console Project
-This is difficult to find in the Create New Project dialog without selecting all three categories, language, os and project type.
+This is difficult to find in the Create New F# Project dialog without selecting all three categories, language, os and project type.
 ![F# Console Project](https://github.com/BNU-Comp/FSharp/blob/main/images/fsharp_solution.jpg)
 ## New Git Experience in Visual Studio 
 
