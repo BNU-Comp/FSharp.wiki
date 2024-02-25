@@ -20,6 +20,9 @@
 
 ![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet%20run.jpg)
 
+# Using GitHub Copilot
+![Copilot]()
+
 # Running F# Interactively with VS-Code
 There are several ways that F# can be executed interactively using VS-Code.  
 1. In the terminal window type **"dotnet fsi"**, enter your code terminated by "**;;**" "**#quit;;**" to quit.
