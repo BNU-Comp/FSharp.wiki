@@ -21,7 +21,9 @@
 ![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet%20run.jpg)
 
 # Using GitHub Copilot
-![Copilot]()
+GitHub Copilot can be added as an extension to VS Code.  You need to sign up as a student on GitHub to get free access to GitHub Copilot.
+
+![Copilot](https://github.com/BNU-Comp/FSharp/blob/main/images/copilot.jpg)
 
 # Running F# Interactively with VS-Code
 There are several ways that F# can be executed interactively using VS-Code.  
