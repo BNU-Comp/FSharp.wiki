@@ -4,7 +4,7 @@
 1. You need to install [.NET SDK 8.0](https://dotnet.microsoft.com/en-us/download) 
 2. Then download and install [Visual Studio Code](https://code.visualstudio.com/download)
 3. You may need to install [Git version control system](https://git-scm.com/download) to use Git inside Visual Studio Code.
-4. To program in F# you need to install the ionide-F# extension in Visual Studio Code.
+4. To program in F# you need to install the Ionide-F# extension in Visual Studio Code.
 
 ![F# Inonide](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-Ionide.jpg)
 
