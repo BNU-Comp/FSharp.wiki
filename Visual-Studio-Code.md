@@ -16,10 +16,16 @@
 5. Goto File -> Open Folder and open the folder.
 6. Enter "**dotnet new console -lang F#**"
 7. To run the program enter "**dotnet run**"
-8. Before using Git version control add this [.gitignore file to you project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
 
 ![Running F#](https://github.com/BNU-Comp/FSharp/blob/main/images/fs-dotnet%20run.jpg)
 
+# Using Git & GitHub Source Control
+1. If Git is not already installed on your computer than install it [Git Downloads](https://git-scm.com/downloads)
+2. Before using Git version control add this [a text file called "**.gitignore**" to your project folder](https://github.com/BNU-Comp/FSharp/blob/main/.gitignore).
+3. .gitignore lists all the types of files that do not need to be under sources control.
+4. Goto Source Control in VS Code and Initialise a Git repository.  Commit the changes locally.
+5. Publish your local repository to an empty GitHub repository.  It needs to be public for tutors to access.
+ 
 # Using GitHub Copilot
 GitHub Copilot can be added as an extension to VS Code.  You need to sign up as a student on GitHub to get free access to GitHub Copilot.
 
