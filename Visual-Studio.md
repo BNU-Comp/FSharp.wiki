@@ -13,6 +13,7 @@ Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/lo
 # VS F# Console Project
 This is difficult to find in the Create New F# Project dialog without selecting all three categories, language, os and project type.
 ![F# Console Project](https://github.com/BNU-Comp/FSharp/blob/main/images/fsharp_solution.jpg)
+
 ## New Git Experience in Visual Studio 
 
 As of version 16.8.3 Visual Studio is now the default experience and there is a Git menu in the main menu bar.
@@ -20,6 +21,10 @@ As of version 16.8.3 Visual Studio is now the default experience and there is a 
 [This is summarised in this 5 minute video](https://youtu.be/UHrAg3iKoe0)    
 
 [More details can be found in this Microsoft Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/git-with-visual-studio?view=vs-2019)
+
+1. Goto Git Changes window and click on Create Git Repository
+2. After every code change click on **Commit & Push** to save changes.
+![Git Changes]()
 
 ## History of Visual Studio
 
