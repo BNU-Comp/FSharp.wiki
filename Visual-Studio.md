@@ -10,7 +10,7 @@ It is no longer available on the mac.  Users of the mac will now have to use Vis
   
 Alternatively you can go to [BucksAnywhere](https://bucksanywhere.bucks.ac.uk/login) and use Visual Studio 2022 Enterprise edition.  This does not install the software in the usual way.  It uses Microsoft's [System Centre Configuration Manager (SCCM) ](https://docs.microsoft.com/en-us/mem/configmgr/core/understand/introduction) which has been available since 2012 and requires the installation of an AppsAnywhere client.
 
-# VS F# Console Project
+## VS F# Console Project
 This is difficult to find in the Create New F# Project dialog without selecting all three categories, language, os and project type.
 ![F# Console Project](https://github.com/BNU-Comp/FSharp/blob/main/images/fsharp_solution.jpg)
 
@@ -26,6 +26,11 @@ As of version 16.8.3 Visual Studio is now the default experience and there is a 
 2. After every code change click on **Commit & Push** to save changes.
 
 ![Git Changes](https://github.com/BNU-Comp/FSharp/blob/main/images/createGit.jpg)
+
+## Adding New Source Files for F#
+1. Click on the project name in the solution explorer and select **Add New Item**
+2. In the New Items dialog select **Source File F#" and give it a name
+
 
 ## History of Visual Studio
 
