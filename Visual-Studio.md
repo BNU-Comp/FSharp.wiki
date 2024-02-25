@@ -24,6 +24,7 @@ As of version 16.8.3 Visual Studio is now the default experience and there is a 
 
 1. Goto Git Changes window and click on Create Git Repository
 2. After every code change click on **Commit & Push** to save changes.
+
 ![Git Changes](https://github.com/BNU-Comp/FSharp/blob/main/images/createGit.jpg)
 
 ## History of Visual Studio
